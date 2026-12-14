@@ -1,0 +1,12 @@
+# Use the connector ID configured in the i2 Connect gateway.
+# ALWAYS mode requires a server-reachable connector URL. See the security warning in the README.
+# connector.example.baseUrl=http://connector-host:port
+# connector.example.executionMode=ALWAYS
+# SESSION mode uses the signed-in web client and does not require a baseUrl.
+# connector.example-session.executionMode=SESSION
+# connector.example.excludedProperties=PROPERTY_TYPE_ID
+
+maxRecords=10000
+requestTimeoutSeconds=60
+maxWatchesPerRun=50
+minIntervalMinutes=1

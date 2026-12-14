@@ -1,0 +1,5 @@
+{
+  "plugins": [
+    { "name": "i2-connect-watch" }
+  ]
+}

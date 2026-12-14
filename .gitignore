@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+.cache/
+.vscode/
+.env
+.env.*
+.npmrc
+secrets/
+i2-connect-watch/devproxy.json
+*.log

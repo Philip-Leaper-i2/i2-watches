@@ -1,0 +1,9 @@
+{
+  "$schema": "https://i2group.github.io/notebook-sdk/schemas/devproxy.json",
+  "server": "https://example.invalid:9443/opal",
+  "skipHttpsCertificateVerification": false,
+  "port": 4000,
+  "plugins": [
+    "http://localhost:8080/opal/plugins/i2-connect-watch"
+  ]
+}

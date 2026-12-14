@@ -1,0 +1,2 @@
+CustomTaskScheduler.WatchRunner.Class=com.i2group.ps.watch.WatchScheduledTask
+CustomTaskScheduler.WatchRunner.Expression=* * * * *

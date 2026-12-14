@@ -1,0 +1,15 @@
+{
+  "$schema": "https://i2group.github.io/notebook-sdk/schemas/plugin-manifest.json",
+  "name": "i2-connect-watch",
+  "pluginId": "2955b6e2-8e52-4334-abb8-16a1c5ef38b7",
+  "pluginVersion": "1.0.0",
+  "entryPointUrl": "./entrypoint.js",
+  "entryPointCsp": {
+    "script-src": "'unsafe-eval'",
+    "connect-src": "*"
+  },
+  "toolViewCsp": {
+    "style-src": "'unsafe-inline'",
+    "connect-src": "'self'"
+  }
+}
